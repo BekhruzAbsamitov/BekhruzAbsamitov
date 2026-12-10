@@ -22,16 +22,6 @@
 - 🏆 Winner of the **JetBrains Challenge at hackaTUM 2026** with [Matrix Shield](https://github.com/BekhruzAbsamitov/matrix-shield).
 - 🧩 I solve LeetCode problems regularly and write notes on the algorithms behind them.
 
-### 🚀 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🛡️ **[matrix-shield](https://github.com/BekhruzAbsamitov/matrix-shield)** | Local privacy gateway for AI coding agents. **Winner, JetBrains Challenge @ hackaTUM 2026** · [Devpost](https://devpost.com/software/test-8qvdpb) | Go · Python · Docker |
-| 🧪 **[chemprop-tabpfn](https://github.com/BekhruzAbsamitov/chemprop-tabpfn)** | Master's thesis: TabPFN as a surrogate for active learning in drug discovery, with a Chemprop encoder trained through the frozen TabPFN | Python · PyTorch · Jupyter |
-| 🎵 **[resource-service](https://github.com/BekhruzAbsamitov/resource-service)** · [song-service](https://github.com/BekhruzAbsamitov/song-service) · [resource-processor](https://github.com/BekhruzAbsamitov/resource-processor-service) · [eureka](https://github.com/BekhruzAbsamitov/cloud-eureka-discovery-service) | Microservice system for processing MP3 files and managing song metadata, with service discovery | Java · Spring Cloud · Eureka |
-| 📨 **[kafka-streams](https://github.com/BekhruzAbsamitov/kafka-streams)** | Stream processing with Kafka Streams | Java · Kafka |
-| 🧠 **[leetcode-problems](https://github.com/BekhruzAbsamitov/leetcode-problems)** | My LeetCode solutions, organized by topic, with notes on core algorithms and data structures | Java |
-
 ### 🧰 Tech stack
 
 <p>
