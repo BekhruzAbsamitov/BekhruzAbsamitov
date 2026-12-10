@@ -17,10 +17,11 @@
 
 ### 🧑‍💻 About me
 
-- 🛠️ I build **backend systems**: Java & Spring microservices, event-driven messaging with Kafka and RabbitMQ, and services in Go.
-- 🤖 I work on **applied ML**. My Master's thesis uses TabPFN as a surrogate model for active learning in drug discovery.
-- 🏆 Winner of the **JetBrains Challenge at hackaTUM 2026** with [Matrix Shield](https://github.com/BekhruzAbsamitov/matrix-shield).
-- 🧩 I solve LeetCode problems regularly and write notes on the algorithms behind them.
+- ⚙️ I mostly use **Java** and **Python**
+- 🎓 Finished my **M.Sc. in Computer Science** at **Saarland University**
+- 🔬 Wrote my Master's thesis at **DFKI** on [TabPFN as a surrogate model for active learning in drug discovery](https://github.com/BekhruzAbsamitov/chemprop-tabpfn)
+- 🏆 Winner of the **JetBrains Challenge at hackaTUM 2026** with [Matrix Shield](https://github.com/BekhruzAbsamitov/matrix-shield)
+- 🔭 Currently **open to new opportunities**. Feel free to [reach out on LinkedIn](https://www.linkedin.com/in/absamitov/)!
 
 ### 🧰 Tech stack
 
